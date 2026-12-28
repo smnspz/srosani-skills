@@ -10,6 +10,14 @@ skill breaking change or a skill removal is MAJOR, fixes are PATCH.
 
 ## [Unreleased]
 
+### Added
+
+- `scaffold-cpp-project` skill: scaffolds a new C++ project from scratch with
+  Conan, CMake and four presets (debug, release, debugSanitize,
+  releaseSanitize), the clang tooling trio (clangd, clang-format, clang-tidy),
+  and pyright pointed at the Conan virtual environment. References
+  `js-ts-best-practices` for the optional embedded frontend.
+
 ## [1.1.1] - 2026-10-17
 
 ### Changed
